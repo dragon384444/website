@@ -74,14 +74,14 @@ export default function CertificationsPage() {
   ]
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100">
+    <div className="bg-gradient-to-br from-gray-900 to-gray-800 min-h-screen">
       <Navigation />
 
       <main className="container mx-auto px-4 py-8">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">
-            <h1 className="text-4xl font-bold text-gray-900 mb-4">Certifications & Credentials</h1>
-            <p className="text-xl text-gray-600">Professional certifications that validate my expertise</p>
+            <h1 className="text-4xl font-bold text-white mb-4">Certifications & Credentials</h1>
+            <p className="text-xl text-gray-300">Professional certifications that validate my expertise</p>
           </div>
 
           <div className="grid gap-6">
@@ -102,7 +102,7 @@ export default function CertificationsPage() {
                       <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-4">
                         <div>
                           <CardTitle className="text-xl mb-2">{cert.title}</CardTitle>
-                          <div className="flex items-center gap-4 text-gray-600 mb-2">
+                          <div className="flex items-center gap-4 text-gray-300 mb-2">
                             <span className="font-semibold">{cert.issuer}</span>
                             <div className="flex items-center gap-1">
                               <Calendar className="w-4 h-4" />
@@ -117,7 +117,7 @@ export default function CertificationsPage() {
                               <Award className="w-3 h-3 mr-1" />
                               {cert.status}
                             </Badge>
-                            <span className="text-xs text-gray-500">ID: {cert.credentialId}</span>
+                            <span className="text-xs text-gray-400">ID: {cert.credentialId}</span>
                           </div>
                         </div>
                         <div className="flex gap-2">
@@ -135,7 +135,7 @@ export default function CertificationsPage() {
                   </div>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-600 mb-4">{cert.description}</p>
+                  <p className="text-gray-300 mb-4">{cert.description}</p>
 
                   <div>
                     <h4 className="font-semibold mb-2">Skills Validated:</h4>
@@ -156,7 +156,7 @@ export default function CertificationsPage() {
             <Card className="bg-blue-50 border-blue-200">
               <CardContent className="p-8">
                 <h3 className="text-xl font-bold mb-4">Continuous Learning</h3>
-                <p className="text-gray-600 mb-4">
+                <p className="text-gray-300 mb-4">
                   I'm committed to staying current with the latest technologies and best practices. Currently pursuing
                   additional certifications in AI/ML and advanced cloud architectures.
                 </p>

@@ -69,14 +69,14 @@ export default function ExperiencePage() {
   ]
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100">
+    <div className="bg-gradient-to-br from-gray-900 to-gray-800 min-h-screen">
       <Navigation />
 
       <main className="container mx-auto px-4 py-8">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-12">
-            <h1 className="text-4xl font-bold text-gray-900 mb-4">Professional Experience</h1>
-            <p className="text-xl text-gray-600">My journey in software development</p>
+            <h1 className="text-4xl font-bold text-white mb-4">Professional Experience</h1>
+            <p className="text-xl text-gray-300">My journey in software development</p>
           </div>
 
           <div className="space-y-8">
@@ -86,7 +86,7 @@ export default function ExperiencePage() {
                   <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
                     <div>
                       <CardTitle className="text-xl mb-2">{exp.title}</CardTitle>
-                      <div className="flex items-center gap-4 text-gray-600">
+                      <div className="flex items-center gap-4 text-gray-300">
                         <span className="font-semibold">{exp.company}</span>
                         <div className="flex items-center gap-1">
                           <MapPin className="w-4 h-4" />
@@ -95,7 +95,7 @@ export default function ExperiencePage() {
                       </div>
                     </div>
                     <div className="flex flex-col items-end gap-2">
-                      <div className="flex items-center gap-1 text-gray-500">
+                      <div className="flex items-center gap-1 text-gray-400">
                         <Calendar className="w-4 h-4" />
                         <span className="text-sm">{exp.period}</span>
                       </div>
@@ -104,11 +104,11 @@ export default function ExperiencePage() {
                   </div>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-600 mb-4">{exp.description}</p>
+                  <p className="text-gray-300 mb-4">{exp.description}</p>
 
                   <div className="mb-4">
                     <h4 className="font-semibold mb-2">Key Achievements:</h4>
-                    <ul className="list-disc list-inside space-y-1 text-gray-600">
+                    <ul className="list-disc list-inside space-y-1 text-gray-300">
                       {exp.achievements.map((achievement, i) => (
                         <li key={i} className="text-sm">
                           {achievement}
@@ -133,7 +133,7 @@ export default function ExperiencePage() {
           </div>
 
           <div className="text-center mt-12">
-            <p className="text-gray-600 mb-4">Want to know more about my work?</p>
+            <p className="text-gray-300 mb-4">Want to know more about my work?</p>
             <Link
               href="/contact"
               className="inline-flex items-center gap-2 text-blue-600 hover:text-blue-800 font-semibold"

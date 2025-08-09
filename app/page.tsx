@@ -8,7 +8,7 @@ import Navigation from "@/components/navigation"
 
 export default function HomePage() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100">
+    <div className="bg-gradient-to-br from-gray-900 to-gray-800 min-h-screen">
       <Navigation />
 
       <main className="container mx-auto px-4 py-8">
@@ -24,9 +24,9 @@ export default function HomePage() {
                 className="rounded-full object-cover border-4 border-white shadow-lg"
               />
             </div>
-            <h1 className="text-4xl font-bold text-gray-900 mb-2">John Doe</h1>
-            <p className="text-xl text-gray-600 mb-4">Full Stack Developer & UI/UX Designer</p>
-            <div className="flex items-center justify-center gap-4 text-gray-500 mb-6">
+            <h1 className="text-4xl font-bold text-white mb-2">John Doe</h1>
+            <p className="text-xl text-gray-300 mb-4">Full Stack Developer & UI/UX Designer</p>
+            <div className="flex items-center justify-center gap-4 text-gray-400 mb-6">
               <div className="flex items-center gap-1">
                 <MapPin className="w-4 h-4" />
                 <span>Jakarta, Indonesia</span>
@@ -50,36 +50,36 @@ export default function HomePage() {
           {/* About Section */}
           <Card className="mb-8">
             <CardContent className="p-8">
-              <h2 className="text-2xl font-bold mb-4">About Me</h2>
-              <p className="text-gray-600 leading-relaxed mb-6">
+              <h2 className="text-2xl font-bold mb-4 text-white">About Me</h2>
+              <p className="text-gray-300 leading-relaxed mb-6">
                 Passionate full-stack developer with over 5 years of experience in creating innovative web applications
                 and user experiences. I specialize in modern JavaScript frameworks, cloud technologies, and have a keen
                 eye for design. I love turning complex problems into simple, beautiful, and intuitive solutions.
               </p>
               <div className="grid md:grid-cols-2 gap-6">
                 <div>
-                  <h3 className="font-semibold mb-3">Personal Info</h3>
+                  <h3 className="font-semibold mb-3 text-white">Personal Info</h3>
                   <div className="space-y-2 text-sm">
                     <div className="flex justify-between">
-                      <span className="text-gray-500">Full Name:</span>
+                      <span className="text-gray-400">Full Name:</span>
                       <span>John Doe</span>
                     </div>
                     <div className="flex justify-between">
-                      <span className="text-gray-500">Age:</span>
+                      <span className="text-gray-400">Age:</span>
                       <span>28 Years</span>
                     </div>
                     <div className="flex justify-between">
-                      <span className="text-gray-500">Location:</span>
+                      <span className="text-gray-400">Location:</span>
                       <span>Jakarta, Indonesia</span>
                     </div>
                     <div className="flex justify-between">
-                      <span className="text-gray-500">Languages:</span>
+                      <span className="text-gray-400">Languages:</span>
                       <span>Indonesian, English</span>
                     </div>
                   </div>
                 </div>
                 <div>
-                  <h3 className="font-semibold mb-3">Contact Info</h3>
+                  <h3 className="font-semibold mb-3 text-white">Contact Info</h3>
                   <div className="space-y-2 text-sm">
                     <div className="flex items-center gap-2">
                       <Mail className="w-4 h-4 text-gray-400" />
@@ -98,10 +98,10 @@ export default function HomePage() {
           {/* Skills Section */}
           <Card className="mb-8">
             <CardContent className="p-8">
-              <h2 className="text-2xl font-bold mb-6">Skills & Technologies</h2>
+              <h2 className="text-2xl font-bold mb-6 text-white">Skills & Technologies</h2>
               <div className="grid md:grid-cols-3 gap-6">
                 <div>
-                  <h3 className="font-semibold mb-3">Frontend</h3>
+                  <h3 className="font-semibold mb-3 text-white">Frontend</h3>
                   <div className="flex flex-wrap gap-2">
                     <Badge variant="secondary">React</Badge>
                     <Badge variant="secondary">Next.js</Badge>
@@ -111,7 +111,7 @@ export default function HomePage() {
                   </div>
                 </div>
                 <div>
-                  <h3 className="font-semibold mb-3">Backend</h3>
+                  <h3 className="font-semibold mb-3 text-white">Backend</h3>
                   <div className="flex flex-wrap gap-2">
                     <Badge variant="secondary">Node.js</Badge>
                     <Badge variant="secondary">Python</Badge>
@@ -121,7 +121,7 @@ export default function HomePage() {
                   </div>
                 </div>
                 <div>
-                  <h3 className="font-semibold mb-3">Tools & Others</h3>
+                  <h3 className="font-semibold mb-3 text-white">Tools & Others</h3>
                   <div className="flex flex-wrap gap-2">
                     <Badge variant="secondary">Docker</Badge>
                     <Badge variant="secondary">AWS</Badge>
@@ -138,8 +138,8 @@ export default function HomePage() {
           <div className="grid md:grid-cols-3 gap-6">
             <Card className="hover:shadow-lg transition-shadow cursor-pointer">
               <CardContent className="p-6 text-center">
-                <h3 className="font-semibold mb-2">Experience</h3>
-                <p className="text-gray-600 text-sm mb-4">View my professional journey and work history</p>
+                <h3 className="font-semibold mb-2 text-white">Experience</h3>
+                <p className="text-gray-300 text-sm mb-4">View my professional journey and work history</p>
                 <Button asChild variant="outline" size="sm">
                   <Link href="/experience">View Experience</Link>
                 </Button>
@@ -148,8 +148,8 @@ export default function HomePage() {
 
             <Card className="hover:shadow-lg transition-shadow cursor-pointer">
               <CardContent className="p-6 text-center">
-                <h3 className="font-semibold mb-2">Certifications</h3>
-                <p className="text-gray-600 text-sm mb-4">Check out my professional certifications</p>
+                <h3 className="font-semibold mb-2 text-white">Certifications</h3>
+                <p className="text-gray-300 text-sm mb-4">Check out my professional certifications</p>
                 <Button asChild variant="outline" size="sm">
                   <Link href="/certifications">View Certificates</Link>
                 </Button>
@@ -158,8 +158,8 @@ export default function HomePage() {
 
             <Card className="hover:shadow-lg transition-shadow cursor-pointer">
               <CardContent className="p-6 text-center">
-                <h3 className="font-semibold mb-2">Contact</h3>
-                <p className="text-gray-600 text-sm mb-4">Get in touch for collaboration opportunities</p>
+                <h3 className="font-semibold mb-2 text-white">Contact</h3>
+                <p className="text-gray-300 text-sm mb-4">Get in touch for collaboration opportunities</p>
                 <Button asChild variant="outline" size="sm">
                   <Link href="/contact">Contact Me</Link>
                 </Button>

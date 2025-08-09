@@ -8,14 +8,14 @@ import Navigation from "@/components/navigation"
 
 export default function ContactPage() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100">
+    <div className="bg-gradient-to-br from-gray-900 to-gray-800 min-h-screen">
       <Navigation />
 
       <main className="container mx-auto px-4 py-8">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
-            <h1 className="text-4xl font-bold text-gray-900 mb-4">Get In Touch</h1>
-            <p className="text-xl text-gray-600">Let's discuss your next project or collaboration opportunity</p>
+            <h1 className="text-4xl font-bold text-white mb-4">Get In Touch</h1>
+            <p className="text-xl text-gray-300">Let's discuss your next project or collaboration opportunity</p>
           </div>
 
           <div className="grid lg:grid-cols-3 gap-8">
@@ -35,7 +35,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <p className="font-semibold">Email</p>
-                      <p className="text-gray-600 text-sm">john.doe@email.com</p>
+                      <p className="text-gray-300 text-sm">john.doe@email.com</p>
                     </div>
                   </div>
 
@@ -45,7 +45,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <p className="font-semibold">Phone</p>
-                      <p className="text-gray-600 text-sm">+62 812 3456 7890</p>
+                      <p className="text-gray-300 text-sm">+62 812 3456 7890</p>
                     </div>
                   </div>
 
@@ -55,7 +55,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <p className="font-semibold">Location</p>
-                      <p className="text-gray-600 text-sm">Jakarta, Indonesia</p>
+                      <p className="text-gray-300 text-sm">Jakarta, Indonesia</p>
                     </div>
                   </div>
 
@@ -65,7 +65,7 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <p className="font-semibold">Response Time</p>
-                      <p className="text-gray-600 text-sm">Within 24 hours</p>
+                      <p className="text-gray-300 text-sm">Within 24 hours</p>
                     </div>
                   </div>
                 </CardContent>
@@ -96,7 +96,7 @@ export default function ContactPage() {
               <Card className="bg-blue-50 border-blue-200">
                 <CardContent className="p-6">
                   <h3 className="font-semibold mb-2">Available for:</h3>
-                  <ul className="text-sm text-gray-600 space-y-1">
+                  <ul className="text-sm text-gray-300 space-y-1">
                     <li>• Full-time opportunities</li>
                     <li>• Freelance projects</li>
                     <li>• Consulting work</li>
@@ -111,7 +111,7 @@ export default function ContactPage() {
               <Card>
                 <CardHeader>
                   <CardTitle>Send Me a Message</CardTitle>
-                  <p className="text-gray-600">Fill out the form below and I'll get back to you as soon as possible.</p>
+                  <p className="text-gray-300">Fill out the form below and I'll get back to you as soon as possible.</p>
                 </CardHeader>
                 <CardContent>
                   <form className="space-y-6">
@@ -154,7 +154,7 @@ export default function ContactPage() {
                     <div className="space-y-4">
                       <div className="flex items-start gap-2">
                         <input type="checkbox" id="privacy" className="mt-1" required />
-                        <label htmlFor="privacy" className="text-sm text-gray-600">
+                        <label htmlFor="privacy" className="text-sm text-gray-300">
                           I agree to the privacy policy and terms of service *
                         </label>
                       </div>
@@ -177,19 +177,19 @@ export default function ContactPage() {
                   <div className="space-y-4">
                     <div>
                       <h4 className="font-semibold mb-2">What's your typical response time?</h4>
-                      <p className="text-gray-600 text-sm">
+                      <p className="text-gray-300 text-sm">
                         I usually respond to emails within 24 hours during business days.
                       </p>
                     </div>
                     <div>
                       <h4 className="font-semibold mb-2">Do you work on weekends?</h4>
-                      <p className="text-gray-600 text-sm">
+                      <p className="text-gray-300 text-sm">
                         For urgent projects, yes. However, I prefer to discuss timeline expectations upfront.
                       </p>
                     </div>
                     <div>
                       <h4 className="font-semibold mb-2">What's your hourly rate?</h4>
-                      <p className="text-gray-600 text-sm">
+                      <p className="text-gray-300 text-sm">
                         My rates vary depending on the project complexity and timeline. Let's discuss your specific
                         needs.
                       </p>
